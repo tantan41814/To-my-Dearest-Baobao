@@ -1,0 +1,42 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=IM+Fell+English:ital@0;1&family=Montserrat:wght@400;500;600&display=swap');
+:root{--paper:#fbf4ec;--paper2:#f5e9df;--ink:#493b36;--muted:#8c746d;--rose:#c98291;--rose2:#e8c4c9;--line:#ddc8b9;--green:#77836b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:'Cormorant Garamond',Georgia,serif;font-size:19px;line-height:1.65}
+body:before{content:"";position:fixed;inset:12px;border:1px solid var(--line);pointer-events:none;z-index:10}
+a{color:var(--rose);text-decoration:none}a:hover{color:#965565}
+.site-header{max-width:1080px;margin:auto;padding:35px 28px 15px;text-align:center}
+.brand{font-family:'IM Fell English',serif;font-size:clamp(27px,5vw,42px);color:var(--ink);letter-spacing:1px}
+.brand small{display:block;font:10px Montserrat,sans-serif;letter-spacing:4px;text-transform:uppercase;color:var(--muted);margin-top:3px}
+nav{display:flex;justify-content:center;gap:clamp(10px,3vw,27px);flex-wrap:wrap;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:12px 8px;margin-top:22px}
+nav a{font:10px Montserrat,sans-serif;letter-spacing:1.5px;text-transform:uppercase;color:var(--ink);padding:5px 2px}
+nav a.active,nav a:hover{color:var(--rose);border-bottom:1px solid var(--rose)}
+main{max-width:900px;margin:0 auto;padding:48px 28px 80px}
+.kicker{text-align:center;font:10px Montserrat,sans-serif;letter-spacing:3px;text-transform:uppercase;color:var(--rose);margin-bottom:13px}
+h1,h2,h3{font-family:'IM Fell English',Georgia,serif;font-weight:400;line-height:1.15;text-align:center}
+h1{font-size:clamp(42px,8vw,72px);margin:8px 0 20px}h2{font-size:clamp(32px,5vw,48px);margin:10px 0 20px}h3{font-size:27px}
+.lead{text-align:center;font-size:23px;color:var(--muted);max-width:650px;margin:0 auto 30px}
+.rule{display:flex;align-items:center;gap:15px;justify-content:center;color:var(--rose);margin:25px auto;font-size:20px}.rule:before,.rule:after{content:"";height:1px;width:70px;background:var(--line)}
+.paper-card{background:rgba(255,252,247,.68);border:1px solid var(--line);padding:clamp(24px,5vw,52px);box-shadow:0 8px 25px #72594b0d;position:relative}
+.paper-card:after{content:"";position:absolute;inset:7px;border:1px solid #eadbd0;pointer-events:none}
+.letter{font-size:21px;line-height:1.85;white-space:pre-line}
+.signature{font-family:'IM Fell English',serif;font-style:italic;font-size:27px;text-align:right;margin-top:25px;color:var(--rose)}
+.btn{display:inline-block;border:1px solid var(--rose);padding:10px 22px;font:10px Montserrat,sans-serif;letter-spacing:1.5px;text-transform:uppercase;color:var(--deep,var(--ink));margin:7px}
+.center{text-align:center}.flower{color:var(--rose);font-size:23px}.small-note{font:10px Montserrat,sans-serif;letter-spacing:1px;color:var(--muted);text-transform:uppercase}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:30px}
+.reason{padding:23px;background:#fffaf5;border:1px solid var(--line);text-align:center}
+.reason .number{font:11px Montserrat,sans-serif;color:var(--rose);letter-spacing:2px}
+.reason h3{margin:8px 0}.reason p{margin:0;color:var(--muted)}
+.photo-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin:30px 0}
+.photo{margin:0;background:#fffaf5;border:1px solid var(--line);padding:9px;transform:rotate(-1deg);box-shadow:0 5px 15px #5c40350d}
+.photo:nth-child(even){transform:rotate(1deg)}.photo img{display:block;width:100%;height:250px;object-fit:cover;background:var(--paper2);border:1px solid #eadbd0}
+.photo figcaption{text-align:center;font-style:italic;color:var(--muted);padding:8px 3px 3px}
+.timeline{border-left:1px solid var(--rose2);margin:35px auto;max-width:650px;padding-left:25px}
+.moment{position:relative;margin:0 0 30px}.moment:before{content:"✿";position:absolute;left:-35px;top:0;color:var(--rose);background:var(--paper);padding:0 3px}
+.moment h3{text-align:left;margin:0 0 5px}.moment p{margin:0;color:var(--muted)}
+.song-box{text-align:center;max-width:650px;margin:30px auto;padding:35px;background:#f7eae7;border:1px solid var(--rose2)}
+.song-title{font-size:34px;font-family:'IM Fell English',serif}.song-artist{font-style:italic;color:var(--muted)}
+audio{width:100%;margin-top:18px}iframe{width:100%;aspect-ratio:16/9;border:0;margin-top:20px}
+.site-footer{text-align:center;border-top:1px solid var(--line);padding:25px 15px 45px;color:var(--muted);font:10px Montserrat,sans-serif;letter-spacing:1.5px;text-transform:uppercase}
+.flower-row{font-size:23px;letter-spacing:12px;text-align:center;color:var(--rose);margin:25px 0}
+@media(max-width:560px){body:before{inset:5px}main{padding:35px 22px 60px}.site-header{padding-top:25px}nav{gap:7px 15px}.photo img{height:220px}}
